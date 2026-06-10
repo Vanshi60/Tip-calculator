@@ -1,0 +1,63 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    background:url("https://img.freepik.com/free-photo/notepad-calculator_140725-23286.jpg?semt=ais_hybrid&w=740&q=80") no-repeat center center;
+    background-size:cover;
+    position:relative;
+}
+
+/* Position on yellow area */
+.tip-box{
+    position:absolute;
+    top:120px;
+    right:180px;
+
+    width:350px;
+    background:rgba(255,255,255,0.9);
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.tip-box h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:black;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.result{
+    margin-top:20px;
+    font-size:18px;
+}
+
+.result p{
+    margin:10px 0;
+}
